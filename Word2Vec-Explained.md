@@ -1,6 +1,6 @@
 Negative sampling is online learning optimization that increases the weight of the positive instances and reduces the weights of the negative instances.
 
-The negative sampling optimizer initiates an array representing the vocabulary count distribution with their counts being vocab count^DIST_POWER/(vocab size*sample size*10); The final line of initDistributionTable(...) truncates the array when all the words are added.
+The negative sampling optimizer initiates an array representing the vocabulary count distribution with their counts being vocab count^DIST_POWER/(vocab size * sample size * 10); The final line of initDistributionTable(...) truncates the array when all the words are added.
 
 Continuous Bag of Words calls learnBagOfWords(...) in NegativeSample, which in turn increases the weights of the passed in word and decreases the weight of a sample of words drawn from a distribution table that does not include the passed in word.
 In the Skip-Gram architecture, the same thing happens but learnSkipGram is called instead of learnBagOfWords.
